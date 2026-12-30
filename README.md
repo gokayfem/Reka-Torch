@@ -29,25 +29,3 @@ print(out.shape)  # Printing the shape of the output tensor
 
 # License
 MIT
-
-## Citing this fork
-
-For the original work, please cite [kyegomez/Reka-Torch](https://github.com/kyegomez/Reka-Torch) and follow its citation instructions. Use the entry below to identify this fork.
-
-Fork maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
-
-<details>
-<summary>📚 <i>BibTeX</i></summary>
-
-```bibtex
-@misc{aydogan2024rekatorch,
-  author       = {{kyegomez/Reka-Torch contributors} and Gökay Aydoğan},
-  title        = {{Reka-Torch (gokayfem fork of kyegomez/Reka-Torch)}},
-  year         = {2024},
-  howpublished = {\url{https://github.com/gokayfem/Reka-Torch}},
-  note         = {GitHub fork of kyegomez/Reka-Torch, maintained by gokayfem},
-  url          = {https://github.com/gokayfem/Reka-Torch}
-}
-```
-
-</details>
